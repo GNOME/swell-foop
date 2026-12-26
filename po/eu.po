@@ -9,9 +9,9 @@
 msgid ""
 msgstr "Project-Id-Version: swell-foop master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/swell-foop/issues\n"
-"POT-Creation-Date: 2024-01-17 00:11+0000\n"
-"PO-Revision-Date: 2024-03-09 10:00+0100\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"POT-Creation-Date: 2026-10-30 08:41+0000\n"
+"PO-Revision-Date: 2026-12-26 10:00+0100\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
@@ -21,18 +21,18 @@ msgstr "Project-Id-Version: swell-foop master\n"
 
 #. Translators: title of the window displayed by window managers; name of the application
 #. Translators: name of the program, as seen in the headerbar, in GNOME Shell, or in the about dialog
-#: data/org.gnome.SwellFoop.appdata.xml.in:7
-#: data/org.gnome.SwellFoop.desktop.in:3 data/ui/swell-foop.ui:135
-#: src/swell-foop.vala:16
+#: data/org.gnome.SwellFoop.metainfo.xml.in:7
+#: data/org.gnome.SwellFoop.desktop.in:2 data/ui/swell-foop.ui:137
+#: src/swell-foop.vala:18
 msgid "Swell Foop"
 msgstr "Swell Foop"
 
-#: data/org.gnome.SwellFoop.appdata.xml.in:8
-#: data/org.gnome.SwellFoop.desktop.in:4
+#: data/org.gnome.SwellFoop.metainfo.xml.in:8
+#: data/org.gnome.SwellFoop.desktop.in:3
 msgid "Clear the screen by removing groups of colored and shaped tiles"
 msgstr "Garbitu pantaila koloretako eta formadun fitxak kenduta"
 
-#: data/org.gnome.SwellFoop.appdata.xml.in:10
+#: data/org.gnome.SwellFoop.metainfo.xml.in:10
 msgid ""
 "Remove as many squares as possible from the board. Click on a group of "
 "squares of the same color to make them all disappear in one fell swoop, "
@@ -41,18 +41,19 @@ msgid ""
 "of squares, and also for clearing the entire board."
 msgstr "Kendu ahalik eta karratu gehienen mahaitik. Egin klik kolore berdineko karratu talde baten gainean guztiak kolpe batez desagertzeko, eta beste karratuak gainera erortzeko. Ezinezkoa da karratu bakar bat kentzea. Zenbat eta handiago izan kentzen den karratu taldea, are eta puntuazio hobeagoa izango duzu."
 
-#: data/org.gnome.SwellFoop.appdata.xml.in:17
+#: data/org.gnome.SwellFoop.metainfo.xml.in:17
 msgid ""
 "Swell Foop is always very quick to play, but you can make it somewhat longer "
 "by changing the board size."
 msgstr "Swell Foop beti da oso azkarra jokatzeko, baina mahaiaren tamaina alda dezakezu nolabait geldotzeko."
 
-#: data/org.gnome.SwellFoop.appdata.xml.in:83
+#: data/org.gnome.SwellFoop.metainfo.xml.in:164
+#: data/org.gnome.SwellFoop.metainfo.xml.in:166
 msgid "Robert Roth"
 msgstr "Robert Roth"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.SwellFoop.desktop.in:6
+#: data/org.gnome.SwellFoop.desktop.in:5
 msgid "game;logic;board;same;matching;"
 msgstr "jokoa;logika;taula;berdina;bat datorrena;"
 
@@ -140,12 +141,12 @@ msgid ""
 msgstr "Balioa “ezer ere ez” da ez badago gordetako jokorik. Bestela, hasierako taularen kopia bat, historiaren indize bat eta koordenatu-matrize baten bidez gordetako ekintzen historia."
 
 #. Translators: text appearing on the first-run screen; to test, run `gsettings set org.gnome.swell-foop first-run true` before launching application
-#: data/ui/first-run.ui:39
+#: data/ui/first-run.ui:27
 msgid "Welcome to Swell Foop"
 msgstr "Ongi etorri Swell Foop aplikaziora"
 
 #. Translators: label of the button of the first-run screen; to test, run `gsettings set org.gnome.swell-foop first-run true` before launching application
-#: data/ui/first-run.ui:60
+#: data/ui/first-run.ui:32
 msgid "Let’s _Play"
 msgstr "Joka _dezagun"
 
@@ -155,276 +156,270 @@ msgid "Game Over"
 msgstr "Jokoa amaitu da"
 
 #. Translators: label of the button on the game over screen
-#: data/ui/game-over.ui:68
+#: data/ui/game-over.ui:65
 msgid "_Play Again"
 msgstr "Jokatu _berriro"
 
 #. Translators: title of a section in the Keyboard Shortcuts dialog; contains "Move keyboard highlight" and "Destroy selected block"
-#: data/ui/help-overlay.ui:31
+#: data/ui/help-overlay.ui:27
 msgctxt "shortcut window"
 msgid "Play with keyboard"
 msgstr "Jokatu teklatuarekin"
 
 #. Translators: Left/Right/Up/Down arrows actions description in the Keyboard Shortcuts dialog, section "Play with keyboard"; moves highlight
-#: data/ui/help-overlay.ui:36
+#: data/ui/help-overlay.ui:31
 msgctxt "shortcut window"
 msgid "Move keyboard highlight"
 msgstr "Mugitze-teklatuaren nabarmentzea"
 
 #. Translators: Return/space actions description in the Keyboard Shortcuts dialog, section "Play with keyboard"; does as a mouse click
-#: data/ui/help-overlay.ui:44
+#: data/ui/help-overlay.ui:38
 msgctxt "shortcut window"
 msgid "Destroy selected block"
 msgstr "Suntsitu hautatutako blokea"
 
 #. Translators: title of a section in the Keyboard Shortcuts dialog; contains "Undo" and "Redo"
-#: data/ui/help-overlay.ui:54
+#: data/ui/help-overlay.ui:47
 msgctxt "shortcut window"
 msgid "History"
 msgstr "Historia"
 
 #. Translators: Ctrl-Z shortcut description in the Keyboard Shortcuts dialog, section "History"; undoes a move
-#: data/ui/help-overlay.ui:59
+#: data/ui/help-overlay.ui:51
 msgctxt "shortcut window"
 msgid "Undo"
 msgstr "Desegin"
 
 #. Translators: Ctrl-Shift-Z shortcut description in the Keyboard Shortcuts dialog, section "History"; redoes an undone move
-#: data/ui/help-overlay.ui:67
+#: data/ui/help-overlay.ui:58
 msgctxt "shortcut window"
 msgid "Redo"
 msgstr "Berregin"
 
-#. Translators: future shortcut description in the Keyboard Shortcuts dialog, section "History"; resets the current game
-#: data/ui/help-overlay.ui:75
-msgctxt "shortcut window"
-msgid "Restart"
-msgstr "Berrabiarazi"
-
 #. Translators: title of a section in the Keyboard Shortcuts dialog; contains (only) "Start a new game"
-#: data/ui/help-overlay.ui:85
+#: data/ui/help-overlay.ui:77
 msgctxt "shortcut window"
 msgid "Main functions"
 msgstr "Funtzio nagusiak"
 
 #. Translators: Ctrl-N shortcut description in the Keyboard Shortcuts dialog, section Main Functions
-#: data/ui/help-overlay.ui:91
+#: data/ui/help-overlay.ui:82
 msgctxt "shortcut window"
 msgid "Start a new game"
 msgstr "Hasi joko berria"
 
 #. Translators: title of a section in the Keyboard Shortcuts dialog; contains "Help", "About", "Quit"...
-#: data/ui/help-overlay.ui:100
+#: data/ui/help-overlay.ui:90
 msgctxt "shortcut window"
 msgid "Generic"
 msgstr "Orokorra"
 
 #. Translators: F10 shortcut description in the Keyboard Shortcuts dialog, section "Generic": toggles the hamburger menu
-#: data/ui/help-overlay.ui:105
+#: data/ui/help-overlay.ui:94
 msgctxt "shortcut window"
 msgid "Open menu"
 msgstr "Ireki menua"
 
 #. Translators: Ctrl-? shortcut description in the Keyboard Shortcuts dialog, section "Generic": opens Shortcuts dialog
-#: data/ui/help-overlay.ui:113
+#: data/ui/help-overlay.ui:101
 msgctxt "shortcut window"
 msgid "Keyboard shortcuts"
 msgstr "Laster-teklak"
 
 #. Translators: F1 shortcut description in the Keyboard Shortcuts dialog, section "Generic": opens the application help
-#: data/ui/help-overlay.ui:121
+#: data/ui/help-overlay.ui:108
 msgctxt "shortcut window"
 msgid "Help"
 msgstr "Laguntza"
 
-#. Translators: future shortcut description in the Keyboard Shortcuts dialog, section "Generic": shows the About dialog
-#: data/ui/help-overlay.ui:129
-msgctxt "shortcut window"
-msgid "About"
-msgstr "Honi buruz"
-
 #. Translators: Ctrl-Q shortcut description in the Keyboard Shortcuts dialog, section "Generic": quits the application
-#: data/ui/help-overlay.ui:137
+#: data/ui/help-overlay.ui:125
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Irten"
 
 #. Translators: entry of the hamburger menu; starts a new game
 #. Translators: entry of the Setup submenu of the hamburger menu; starts a new game
-#: data/ui/swell-foop.ui:27 data/ui/swell-foop.ui:76
+#: data/ui/swell-foop.ui:29 data/ui/swell-foop.ui:78
 msgid "New Game"
 msgstr "Joko berria"
 
 #. Translators: submenu of the hamburger menu; allows to configure board size and number of colors
-#: data/ui/swell-foop.ui:32
+#: data/ui/swell-foop.ui:34
 msgid "Setup"
 msgstr "Konfigurazioa"
 
 #. Translators: entry of the Setup submenu of the hamburger menu; set size to "small"; other possible sizes are "Nor_mal (15 × 10)" and "_Large (20 × 15)"
-#: data/ui/swell-foop.ui:36
+#: data/ui/swell-foop.ui:38
 msgid "Small (6 × 5)"
 msgstr "Txikia (6 × 5)"
 
 #. Translators: entry of the Setup submenu of the hamburger menu; set size to "normal"; other possible sizes are "_Small (6 × 5)" and "_Large (20 × 15)"
-#: data/ui/swell-foop.ui:42
+#: data/ui/swell-foop.ui:44
 msgid "Normal (15 × 10)"
 msgstr "Normala (15 × 10)"
 
 #. Translators: entry of the Setup submenu of the hamburger menu; set size to "large"; other possible sizes are "_Small (6 × 5)" and "Nor_mal (15 × 10)"
-#: data/ui/swell-foop.ui:48
+#: data/ui/swell-foop.ui:50
 msgid "Large (20 × 15)"
 msgstr "Handia (20 × 15)"
 
 #. Translators: entry of the Setup submenu of the hamburger menu; set number of colors; other possibilities are "T_hree colors" and "_Four colors"
-#: data/ui/swell-foop.ui:56
+#: data/ui/swell-foop.ui:58
 msgid "Two colors"
 msgstr "Bi kolore"
 
 #. Translators: entry of the Setup submenu of the hamburger menu; set number of colors; other possibilities are "_Two colors" and "_Four colors"
-#: data/ui/swell-foop.ui:62
+#: data/ui/swell-foop.ui:64
 msgid "Three colors"
 msgstr "Hiru kolore"
 
 #. Translators: entry of the Setup submenu of the hamburger menu; set number of colors; other possibilities are "_Two colors" and "T_hree colors"
-#: data/ui/swell-foop.ui:68
+#: data/ui/swell-foop.ui:70
 msgid "Four colors"
 msgstr "Lau kolore"
 
 #. Translators: entry of the hamburger menu; displays high scores
-#: data/ui/swell-foop.ui:85
+#: data/ui/swell-foop.ui:87
 msgid "High Scores"
 msgstr "Puntuaziorik onenak"
 
 #. Translators: submenu of the hamburger menu; allows to change the theme; Colors, Shapes and Colors or Boring Shapes
-#: data/ui/swell-foop.ui:90
+#: data/ui/swell-foop.ui:92
 msgid "Appearance"
 msgstr "Itxura"
 
 #. Translators: entry of the Appearance submenu of the hamburger menu; change theme; other possible themes are "Shapes and Colors" and "Boring Shapes"
-#: data/ui/swell-foop.ui:94
+#: data/ui/swell-foop.ui:96
 msgid "Colors"
 msgstr "Koloreak"
 
 #. Translators: entry of the Appearance submenu of the hamburger menu; change theme; other possible themes are "Colors" and "Boring Shapes"
-#: data/ui/swell-foop.ui:100
+#: data/ui/swell-foop.ui:102
 msgid "Shapes and Colors"
 msgstr "Formak eta koloreak"
 
 #. Translators: entry of the Appearance submenu of the hamburger menu; change theme; other possible themes are "Colors" and "Shapes and Colors"
-#: data/ui/swell-foop.ui:106
+#: data/ui/swell-foop.ui:108
 msgid "Boring Shapes"
 msgstr "Forma aspergarriak"
 
 #. Translators: entry of the hamburger menu; shows a Shortcuts window
-#: data/ui/swell-foop.ui:116
+#: data/ui/swell-foop.ui:118
 msgid "Keyboard Shortcuts"
 msgstr "Laster-teklak"
 
 #. Translators: entry of the hamburger menu; shows a Help window
-#: data/ui/swell-foop.ui:121
+#: data/ui/swell-foop.ui:123
 msgid "_Help"
 msgstr "_Laguntza"
 
 #. Translators: entry of the hamburger menu; shows an About window
-#: data/ui/swell-foop.ui:126
+#: data/ui/swell-foop.ui:128
 msgid "_About Swell Foop"
 msgstr "Swell Foop jokoari _buruz"
 
 #. Translators: tooltip text of the Undo button; probably a verb
-#: data/ui/swell-foop.ui:148
+#: data/ui/swell-foop.ui:151
 msgid "Undo"
 msgstr "Desegin"
 
 #. Translators: tooltip text of the Redo button; probably a verb
-#: data/ui/swell-foop.ui:163
+#: data/ui/swell-foop.ui:160
 msgid "Redo"
 msgstr "Berregin"
 
 #. Translators: command-line option description, see 'swell-foop --help'
-#: src/swell-foop.vala:25
+#: src/swell-foop.vala:27
 msgid "Print release version and exit"
 msgstr "Erakutsi bertsioaren informazioa eta irten"
 
 #. Translators: About dialog text, name of an author
 #. Translators: About dialog text, name of an artist
-#: src/swell-foop.vala:120 src/swell-foop.vala:128
+#: src/swell-foop.vala:126 src/swell-foop.vala:134
 msgid "Tim Horton"
 msgstr "Tim Horton"
 
 #. Translators: About dialog text, name of an author
-#: src/swell-foop.vala:124
+#: src/swell-foop.vala:130
 msgid "Sophia Yu"
 msgstr "Sophia Yu"
 
-#. Translators: About dialog text, small description of the application
-#: src/swell-foop.vala:137
-msgid ""
-"I want to play that game!\n"
-"You know, they all light-up and you click on them and they vanish!"
-msgstr "Jokatu nahi dut.\n"
-"Badakizu, denak pizten dira eta klik egin behar duzu haien gainean itzaltzeko."
+#: src/swell-foop.vala:141
+msgid "Swell Foop developers"
+msgstr "Swell Foop garatzaileak"
 
 #. Translators: About dialog text, copyright line
-#: src/swell-foop.vala:141
+#: src/swell-foop.vala:146
 msgid "Copyright © 2009 Tim Horton"
 msgstr "Copyright-a © 2009 Tim Horton"
 
 #. Translators: About dialog text, should be replaced with a credit for you and your team; do not translate literally!
-#: src/swell-foop.vala:145
+#: src/swell-foop.vala:150
 msgid "translator-credits"
 msgstr "translator-credits"
 
 #. Translators: name of a possible size of the grid
-#: src/window.vala:59
+#: src/window.vala:60
 msgid "Small"
 msgstr "Txikia"
 
 #. Translators: name of a possible size of the grid
-#: src/window.vala:62
+#: src/window.vala:63
 msgid "Normal"
 msgstr "Arrunta"
 
 #. Translators: name of a possible size of the grid
-#: src/window.vala:65
+#: src/window.vala:66
 msgid "Large"
 msgstr "Handia"
 
 #. Translators: text appearing on the first-run screen; to test, run `gsettings set org.gnome.SwellFoop first-run true` before launching application
-#: src/window.vala:187
+#: src/window.vala:182
 msgid ""
 "Clear as many blocks as you can.\n"
 "Fewer clicks means more points."
 msgstr "Garbitu ahalik eta bloke gehienak.\n"
 "Zenbat eta klik gutxiago, orduan eta puntu gehiago."
 
+#: src/window.vala:214
+#, c-format
+msgid "Score: %u"
+msgstr "Puntuazioa: %u"
+
 #. Translators: the text for the score total shown on the game over screen
-#: src/window.vala:234
+#: src/window.vala:231
 #, c-format
 msgid "%u Points"
 msgstr "%u puntu"
 
 #. Translators: the text for the high score goal shown on the game over screen
-#: src/window.vala:241
+#: src/window.vala:238
 #, c-format
 msgid "%u points to reach the leaderboard"
 msgstr "%u puntu liderra harrapatzeko"
 
+#. Translators: heading of a Dialog that may appear if you start a new game while one is running
+#: src/window.vala:338
+msgid "Start New Game?"
+msgstr "Hasi joko berria?"
+
 #. Translators: text of a Dialog that may appear if you start a new game while one is running
-#: src/window.vala:346
+#: src/window.vala:340
 msgid "Abandon this game to start a new one?"
 msgstr "Utzi joko hau berri batekin hasteko?"
 
 #. Translators: text of one of the two buttons of a Dialog that appears if you start a new game while one is running; the other is “_New Game”
-#: src/window.vala:351
+#: src/window.vala:344
 msgid "_Cancel"
 msgstr "_Utzi"
 
 #. Translators: text of one of the two buttons of a Dialog that appears if you start a new game while one is running; the other is “_Cancel”
-#: src/window.vala:353
+#: src/window.vala:347
 msgid "_New Game"
 msgstr "_Joko berria"
 
-#: src/window.vala:402
+#: src/window.vala:389
 #, c-format
 msgid "%s, %d color"
 msgid_plural "%s, %d colors"
@@ -432,9 +427,25 @@ msgstr[0] "%s, kolore %d"
 msgstr[1] "%s, %d kolore"
 
 #. Translators: in the Scores dialog, label introducing for which board configuration (size and number of colors) the best scores are displayed
-#: src/window.vala:413
+#: src/window.vala:400
 msgid "Type"
 msgstr "Mota"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Restart"
+#~ msgstr "Berrabiarazi"
+
+#~ msgctxt "shortcut window"
+#~ msgid "About"
+#~ msgstr "Honi buruz"
+
+#~ msgid ""
+#~ "I want to play that game!\n"
+#~ "You know, they all light-up and you click on them and they vanish!"
+#~ msgstr ""
+#~ "Jokatu nahi dut.\n"
+#~ "Badakizu, denak pizten dira eta klik egin behar duzu haien gainean "
+#~ "itzaltzeko."
 
 #~ msgid "Zealous animation"
 #~ msgstr "Zealous animazioa"
@@ -447,10 +458,6 @@ msgstr "Mota"
 
 #~ msgid "_Zealous Animation"
 #~ msgstr "Animazio _kartsua"
-
-#, c-format
-#~ msgid "Score: %u"
-#~ msgstr "Puntuazioa: %u"
 
 #~ msgid "The GNOME Project"
 #~ msgstr "GNOME proiektua"
